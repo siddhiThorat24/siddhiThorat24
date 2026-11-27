@@ -14,8 +14,6 @@
 
 </div>
 
-<img src="divider.svg" width="100%" alt="" />
-
 ## About Me
 
 I am a **Computer Science Engineering student and AI/ML Developer**.
@@ -31,8 +29,6 @@ That is why I work across **Machine Learning, Deep Learning, Computer Vision, NL
 </a>
 
 </div>
-
-<img src="divider.svg" width="100%" alt="" />
 
 ## Featured Projects
 
@@ -56,8 +52,6 @@ That is why I work across **Machine Learning, Deep Learning, Computer Vision, NL
     </td>
   </tr>
 </table>
-
-<img src="divider.svg" width="100%" alt="" />
 
 ## Tech Stack
 
@@ -89,13 +83,11 @@ That is why I work across **Machine Learning, Deep Learning, Computer Vision, NL
 | **Cloud & DevOps** | Docker, AWS (EC2, S3, VPC) |
 | **Development Practice** | Git, GitHub |
 
-<img src="divider.svg" width="100%" alt="" />
-
 ## GitHub Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=siddhiThorat24&bg_color=f4faff&color=2e8fd0&line=7cc3f0&point=2e8fd0&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+<img width="100%" src="https://ghchart.rshah.org/2E8FD0/siddhiThorat24" alt="GitHub contribution calendar" />
 
 <br/>
 
@@ -110,4 +102,4 @@ That is why I work across **Machine Learning, Deep Learning, Computer Vision, NL
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=BAE0FA&height=110&section=footer&animation=fadeIn" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=BAE0FA&height=50&section=footer&animation=fadeIn" width="100%" alt="" />
